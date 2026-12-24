@@ -1,0 +1,141 @@
+@layer base {
+  :root {
+    --background: 340 30% 97%;
+    --foreground: 340 25% 12%;
+
+    --card: 340 25% 99%;
+    --card-foreground: 340 25% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 340 25% 12%;
+
+    --primary: 340 65% 48%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 280 30% 92%;
+    --secondary-foreground: 280 40% 30%;
+
+    --muted: 340 20% 94%;
+    --muted-foreground: 340 10% 40%;
+
+    --accent: 320 55% 90%;
+    --accent-foreground: 320 50% 30%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 340 20% 90%;
+    --input: 340 20% 90%;
+    --ring: 340 65% 48%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 340 25% 97%;
+    --sidebar-foreground: 340 15% 30%;
+    --sidebar-primary: 340 65% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 340 30% 93%;
+    --sidebar-accent-foreground: 340 25% 20%;
+    --sidebar-border: 340 20% 90%;
+    --sidebar-ring: 340 65% 48%;
+
+    /* Identity accents */
+    --rose-glow: 340 80% 65%;
+    --lavender: 280 40% 75%;
+    --sakura: 350 60% 88%;
+    --warm-cream: 40 40% 96%;
+    --deep-wine: 340 50% 25%;
+    --star-gold: 45 90% 55%;
+
+    /* Generalized semantic status tokens */
+    --status-success-bg: 155 52% 88%;
+    --status-success-text: 155 55% 22%;
+    --status-success-border: 155 45% 78%;
+
+    --status-info-bg: 210 50% 90%;
+    --status-info-text: 210 55% 26%;
+    --status-info-border: 210 45% 82%;
+
+    --status-neutral-bg: 265 48% 92%;
+    --status-neutral-text: 265 52% 32%;
+    --status-neutral-border: 265 42% 85%;
+
+    --status-warning-bg: 43 58% 88%;
+    --status-warning-text: 43 62% 25%;
+    --status-warning-border: 43 52% 80%;
+
+    --status-danger-bg: 350 48% 90%;
+    --status-danger-text: 350 52% 32%;
+    --status-danger-border: 350 42% 83%;
+
+    /* Secondary accent tag tokens */
+    --tag-accent-bg: 280 48% 92%;
+    --tag-accent-text: 280 50% 30%;
+    --tag-accent-border: 280 40% 85%;
+  }
+
+  .dark {
+    --background: 340 20% 8%;
+    --foreground: 340 15% 92%;
+
+    --card: 340 18% 12%;
+    --card-foreground: 340 15% 92%;
+
+    --popover: 340 18% 12%;
+    --popover-foreground: 340 15% 92%;
+
+    --primary: 340 65% 62%;
+    --primary-foreground: 340 30% 8%;
+
+    --secondary: 280 25% 20%;
+    --secondary-foreground: 280 20% 85%;
+
+    --muted: 340 15% 18%;
+    --muted-foreground: 340 10% 60%;
+
+    --accent: 320 40% 20%;
+    --accent-foreground: 320 30% 85%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 340 15% 20%;
+    --input: 340 15% 20%;
+    --ring: 340 65% 62%;
+
+    --sidebar-background: 340 20% 8%;
+    --sidebar-foreground: 340 10% 85%;
+    --sidebar-primary: 340 65% 62%;
+    --sidebar-primary-foreground: 340 30% 8%;
+    --sidebar-accent: 340 20% 15%;
+    --sidebar-accent-foreground: 340 10% 85%;
+    --sidebar-border: 340 15% 20%;
+    --sidebar-ring: 340 65% 62%;
+
+    /* Generalized semantic status tokens (dark mode) */
+    --status-success-bg: 155 30% 18%;
+    --status-success-text: 155 45% 78%;
+    --status-success-border: 155 25% 28%;
+
+    --status-info-bg: 210 30% 20%;
+    --status-info-text: 210 45% 80%;
+    --status-info-border: 210 25% 30%;
+
+    --status-neutral-bg: 265 28% 22%;
+    --status-neutral-text: 265 42% 82%;
+    --status-neutral-border: 265 22% 32%;
+
+    --status-warning-bg: 43 30% 18%;
+    --status-warning-text: 43 45% 78%;
+    --status-warning-border: 43 25% 28%;
+
+    --status-danger-bg: 350 28% 20%;
+    --status-danger-text: 350 42% 80%;
+    --status-danger-border: 350 22% 30%;
+
+    /* Secondary accent tag tokens (dark mode) */
+    --tag-accent-bg: 280 28% 22%;
+    --tag-accent-text: 280 42% 82%;
+    --tag-accent-border: 280 22% 32%;
+  }
+}

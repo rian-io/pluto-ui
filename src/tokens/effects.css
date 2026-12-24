@@ -1,0 +1,89 @@
+@layer base {
+  :root {
+    --gradient-hero: linear-gradient(
+      135deg,
+      hsl(340 65% 55% / 0.9),
+      hsl(280 40% 55% / 0.8)
+    );
+    --gradient-card: linear-gradient(
+      180deg,
+      hsl(340 25% 99%),
+      hsl(340 30% 96%)
+    );
+    --gradient-accent: linear-gradient(
+      135deg,
+      hsl(350 60% 88%),
+      hsl(280 40% 90%)
+    );
+    --shadow-card: 0 4px 20px -4px hsl(340 40% 50% / 0.12);
+    --shadow-hover: 0 8px 30px -6px hsl(340 40% 50% / 0.2);
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility pluto-hero-overlay {
+  background: var(--gradient-hero);
+}
+
+@utility pluto-card {
+  background: var(--gradient-card);
+  box-shadow: var(--shadow-card);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+  &:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-4px);
+  }
+}
+
+@utility pluto-badge {
+  background: var(--gradient-accent);
+}
+
+@utility pluto-star {
+  color: hsl(var(--star-gold));
+}
+
+@utility pluto-tag {
+  @apply px-2.5 py-1 rounded-full text-xs font-medium;
+  background: hsl(var(--sakura));
+  color: hsl(var(--deep-wine));
+}
+
+@utility pluto-tag-accent {
+  @apply px-2.5 py-1 rounded-full text-xs font-medium;
+  background: hsl(var(--tag-accent-bg));
+  color: hsl(var(--tag-accent-text));
+  border: 1px solid hsl(var(--tag-accent-border));
+}
+
+@utility pluto-section-title {
+  @apply text-2xl font-bold tracking-tight;
+  background: hsl(var(--primary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+@keyframes pluto-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.pluto-animate-float {
+  animation: pluto-float 3s ease-in-out infinite;
+}
