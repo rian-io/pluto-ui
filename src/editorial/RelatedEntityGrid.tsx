@@ -1,5 +1,6 @@
-import type { ReactNode } from "react";
+import type { ImgHTMLAttributes, ReactNode } from "react";
 import { cn } from "../utils/cn";
+import type { EditorialImageRenderer } from "./imageTypes";
 
 export interface RelatedEntityGridProps {
   children: ReactNode;
@@ -39,6 +40,11 @@ export interface RelatedEntityCardProps {
   href?: string;
   /** Custom link renderer for SPA routers (TanStack Router, Next.js, React Router). */
   renderLink?: (props: RelatedEntityLinkRenderProps) => ReactNode;
+  /** Custom image renderer for apps with their own image optimizer (e.g. SmartImage). */
+  renderImage?: EditorialImageRenderer;
+  loading?: ImgHTMLAttributes<HTMLImageElement>["loading"];
+  decoding?: ImgHTMLAttributes<HTMLImageElement>["decoding"];
+  fetchPriority?: ImgHTMLAttributes<HTMLImageElement>["fetchPriority"];
   /** Aspect ratio utility class for the media frame. */
   mediaClassName?: string;
   className?: string;
@@ -56,9 +62,16 @@ export const RelatedEntityCard = ({
   imageAlt,
   href,
   renderLink,
+  renderImage,
+  loading = "lazy",
+  decoding = "async",
+  fetchPriority,
   mediaClassName,
   className,
 }: RelatedEntityCardProps) => {
+  const imgAlt = imageAlt ?? title;
+  const imgClass = "w-full h-full object-cover";
+
   const media = (
     <div
       className={cn(
@@ -67,13 +80,25 @@ export const RelatedEntityCard = ({
       )}
     >
       {imageUrl ? (
-        <img
-          src={imageUrl}
-          alt={imageAlt ?? title}
-          loading="lazy"
-          decoding="async"
-          className="w-full h-full object-cover"
-        />
+        renderImage ? (
+          renderImage({
+            src: imageUrl,
+            alt: imgAlt,
+            className: imgClass,
+            loading,
+            decoding,
+            fetchPriority,
+          })
+        ) : (
+          <img
+            src={imageUrl}
+            alt={imgAlt}
+            loading={loading}
+            decoding={decoding}
+            fetchPriority={fetchPriority}
+            className={imgClass}
+          />
+        )
       ) : (
         <div className="w-full h-full flex items-center justify-center text-muted-foreground text-xs text-center px-2">
           {title}
