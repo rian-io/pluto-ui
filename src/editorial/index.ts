@@ -18,6 +18,16 @@ export { DetailTabs } from "./DetailTabs";
 export type { DetailTabsProps, DetailTab } from "./DetailTabs";
 export { detailTabId, detailPanelId } from "./detailTabIds";
 
+export { DetailSocialLinks } from "./DetailSocialLinks";
+export type { DetailSocialLinksProps } from "./DetailSocialLinks";
+export {
+  getDetailSocialLinks,
+  SpotifyIcon,
+  YoutubeIcon,
+  AppleMusicIcon,
+} from "./socialLinkOptions";
+export type { DetailSocialLink } from "./socialLinkOptions";
+
 export type {
   EditorialImageRenderProps,
   EditorialImageRenderer,
