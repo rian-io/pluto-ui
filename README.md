@@ -12,31 +12,25 @@ Designed for content-heavy web applications that need calm visual hierarchy, str
 - **Editorial layout kit:** Purpose-built detail surfaces for profiles, catalogs, articles, and media pages.
 - **Minimal runtime overhead:** Self-hosted typography (`Outfit` and `Zen Maru Gothic`) and lightweight styling utilities.
 
-## Architecture
+## What's Available (v0.2.1)
 
-- `tokens/` — Color, typography, radius, and animation tokens (CSS variables).
-- `primitives/` — Core UI components (`Button`, `Badge`, `Dialog`, `Tabs`, `Select`, `Input`, `Sheet`, `Tooltip`, etc.).
-- `editorial/` — Composable page patterns:
-  - `DetailPageShell` & `DetailSurface`
-  - `DetailHero`
-  - `DetailTabs`
-  - `DetailSection`
-  - `DetailMetaGrid` & `DetailInlineMeta`
-  - `DetailChipList`
-  - `DetailSocialLinks`
-  - `DetailStates` (skeleton, error, and empty states)
+- **Tokens (`src/tokens/`):** Color, typography, radius (`--radius` bound to `rounded-lg`), and animation CSS variables.
+- **Utilities (`src/utils/`):** `cn` class-merging helper and URL sanitization (`isSafeExternalUrl`, `sanitizeExternalUrl`).
+- **Primitives (`src/primitives/`):** 14 core components — `AspectRatio`, `Avatar`, `Badge`, `Button`, `Card`, `Dialog`, `Input`, `Label`, `Select`, `Separator`, `Sheet`, `Skeleton`, `Tabs`, and `Tooltip`.
+- **Editorial (`src/editorial/`):** Fully decoupled detail-page kit with router-agnostic links (`href` / `onClick` / `asChild` / `renderLink`), optional `renderImage` slots, and English defaults:
+  - Layout & headings: `DetailPageShell`, `DetailSurface`, `DetailHero`, `DetailSection`, `DetailTitle`, `DetailGroupHeading`, `detailEditorialTitleClassName`
+  - Metadata & navigation: `DetailMetaGrid`, `DetailMetaItem`, `DetailInlineMeta`, `DetailChipList`, `DetailChip`, `DetailBackLink`, `DetailTabs`, `detailTabId`, `detailPanelId`
+  - Media, links & states: `DetailPoster`, `DetailLogo`, `RelatedEntityGrid`, `RelatedEntityCard`, `DetailSocialLinks`, `getDetailSocialLinks`, `DetailLoadingState`, `DetailEmptyState`, `DetailErrorState`, `DetailSectionFallback`
 
 ## Getting Started
 
-> Coming soon in v1.0.0 — installation instructions and live component showcase.
+> Coming soon in v0.5.0 — installation instructions and live component showcase.
 
-## Roadmap (v1.0)
+## Next Steps
 
-- [ ] Decouple navigation links (`href` / `onClick` / `asChild`)
-- [ ] Replace app-specific i18n calls with optional text props and English defaults
-- [ ] Accept generic image URLs across media components
-- [ ] Add interactive showcase with fictional sample data
-- [ ] Publish documentation site
+1. **v0.3.0 — Secondary primitives:** Forms and inputs, overlays and menus, and navigation and feedback components.
+2. **v0.4.0 — Heavy components:** `Chart`, `Calendar`, `Command`, `Carousel`, `Sidebar`, and `Table`.
+3. **v0.5.0 — Showcase & landing page:** First version of the landing page and interactive component showcase.
 
 ## License
 
