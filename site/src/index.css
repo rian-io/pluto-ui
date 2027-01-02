@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import "@rian-io/pluto-ui/tokens";
+@source "../../src";
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+.pluto-code-block {
+  font-family:
+    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    monospace;
+}
