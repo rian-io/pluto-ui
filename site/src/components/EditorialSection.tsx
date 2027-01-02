@@ -92,7 +92,7 @@ export function EditorialSection() {
   return (
     <section
       id="editorial"
-      className="border-t border-border/70 bg-muted/30 py-16"
+      className="border-t border-border/70 bg-background py-16"
     >
       <div className="mx-auto max-w-6xl space-y-8 px-4 sm:px-6">
         <div className="space-y-2">
@@ -225,7 +225,7 @@ export function EditorialSection() {
                     title="Table of contents"
                     titleVariant="editorial"
                   >
-                    <ol className="divide-y divide-border rounded-lg border border-border bg-background/60">
+                    <ol className="divide-y divide-border rounded-lg border border-border bg-card">
                       {[
                         "01 · Fibers, Light & Warm Neutrals",
                         "02 · Grids Built for Long-Form Reading",

@@ -72,7 +72,7 @@ function CodeBlock({
           )}
         </Button>
       </div>
-      <pre className="pluto-code-block overflow-x-auto rounded-lg border border-border bg-muted/60 p-3.5 text-xs leading-relaxed text-foreground">
+      <pre className="pluto-code-block overflow-x-auto rounded-lg border border-border bg-card p-3.5 text-xs leading-relaxed text-foreground">
         <code>{code}</code>
       </pre>
     </div>
@@ -151,7 +151,7 @@ export function InstallSection() {
                 </tbody>
               </table>
             </div>
-            <p className="mt-4 rounded-md border border-border bg-muted/50 p-3 text-xs leading-relaxed text-muted-foreground">
+            <p className="mt-4 rounded-md border border-border bg-card p-3 text-xs leading-relaxed text-muted-foreground">
               Heavy entry points available:{" "}
               <code className="pluto-code-block text-foreground">
                 /calendar

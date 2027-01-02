@@ -335,7 +335,7 @@ export function PrimitivesSection() {
               <CardContent className="grid grid-cols-2 items-center gap-4">
                 <AspectRatio
                   ratio={16 / 10}
-                  className="flex flex-col items-center justify-center rounded-lg border border-border bg-gradient-to-br from-sakura/60 via-lavender/35 to-warm-cream p-3 text-center"
+                  className="flex flex-col items-center justify-center rounded-lg border border-border bg-card p-3 text-center"
                 >
                   <Sparkles
                     className="mb-1 size-5 text-deep-wine"

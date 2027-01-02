@@ -100,7 +100,7 @@ export function TokensSection() {
   return (
     <section
       id="tokens"
-      className="border-y border-border/70 bg-muted/30 py-16"
+      className="border-y border-border/70 bg-background py-16"
     >
       <div className="mx-auto max-w-6xl space-y-8 px-4 sm:px-6">
         <div className="space-y-2">
