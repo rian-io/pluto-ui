@@ -12,11 +12,15 @@ Designed for content-heavy web applications that need calm visual hierarchy, str
 - **Editorial layout kit:** Purpose-built detail surfaces for profiles, catalogs, articles, and media pages.
 - **Minimal runtime overhead:** Self-hosted typography (`Outfit` and `Zen Maru Gothic`) and lightweight styling utilities.
 
-## What's Available (v0.2.1)
+## What's Available (v0.3.0)
 
-- **Tokens (`src/tokens/`):** Color, typography, radius (`--radius` bound to `rounded-lg`), and animation CSS variables.
+- **Tokens (`src/tokens/`):** Color, typography, radius (`--radius` bound to `rounded-lg`), and animation CSS variables (including `accordion-down`, `accordion-up`, `fade-in`, and `caret-blink`).
 - **Utilities (`src/utils/`):** `cn` class-merging helper and URL sanitization (`isSafeExternalUrl`, `sanitizeExternalUrl`).
-- **Primitives (`src/primitives/`):** 14 core components — `AspectRatio`, `Avatar`, `Badge`, `Button`, `Card`, `Dialog`, `Input`, `Label`, `Select`, `Separator`, `Sheet`, `Skeleton`, `Tabs`, and `Tooltip`.
+- **Primitives (`src/primitives/`):** 39 components re-exported from the package root:
+  - Core (14): `AspectRatio`, `Avatar`, `Badge`, `Button`, `Card`, `Dialog`, `Input`, `Label`, `Select`, `Separator`, `Sheet`, `Skeleton`, `Tabs`, and `Tooltip`.
+  - Forms & inputs (9): `Checkbox`, `Form`, `InputOTP`, `RadioGroup`, `Slider`, `Switch`, `Textarea`, `Toggle`, and `ToggleGroup`.
+  - Overlays & menus (6): `AlertDialog`, `ContextMenu`, `Drawer`, `DropdownMenu`, `HoverCard`, and `Popover`.
+  - Navigation, layout & feedback (10): `Accordion`, `Alert`, `Breadcrumb`, `Collapsible`, `Menubar`, `NavigationMenu`, `Pagination`, `Progress`, `ScrollArea`, and `Sonner`.
 - **Editorial (`src/editorial/`):** Fully decoupled detail-page kit with router-agnostic links (`href` / `onClick` / `asChild` / `renderLink`), optional `renderImage` slots, and English defaults:
   - Layout & headings: `DetailPageShell`, `DetailSurface`, `DetailHero`, `DetailSection`, `DetailTitle`, `DetailGroupHeading`, `detailEditorialTitleClassName`
   - Metadata & navigation: `DetailMetaGrid`, `DetailMetaItem`, `DetailInlineMeta`, `DetailChipList`, `DetailChip`, `DetailBackLink`, `DetailTabs`, `detailTabId`, `detailPanelId`
@@ -28,9 +32,9 @@ Designed for content-heavy web applications that need calm visual hierarchy, str
 
 ## Next Steps
 
-1. **v0.3.0 — Secondary primitives:** Forms and inputs, overlays and menus, and navigation and feedback components.
-2. **v0.4.0 — Heavy components:** `Chart`, `Calendar`, `Command`, `Carousel`, `Sidebar`, and `Table`.
-3. **v0.5.0 — Showcase & landing page:** First version of the landing page and interactive component showcase.
+1. **v0.4.0 — Heavy components:** `Chart`, `Calendar`, `Command`, `Carousel`, `Sidebar`, and `Table`.
+2. **v0.5.0 — Showcase & landing page:** First version of the landing page and interactive component showcase.
+3. **v0.6.0 — Full-page examples:** Real-world page compositions showcasing heavy components.
 
 ## License
 
