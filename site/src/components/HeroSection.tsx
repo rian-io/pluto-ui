@@ -19,7 +19,7 @@ export function HeroSection() {
   return (
     <section
       id="top"
-      className="relative overflow-hidden border-b border-border/70 bg-gradient-to-b from-sakura/25 via-background to-background"
+      className="relative overflow-hidden border-b border-border/70 bg-background"
     >
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 py-16 sm:px-6 md:py-24 lg:grid-cols-12">
         <div className="space-y-6 lg:col-span-7">
