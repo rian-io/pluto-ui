@@ -72,6 +72,13 @@
     --tag-accent-bg: 280 48% 92%;
     --tag-accent-text: 280 50% 30%;
     --tag-accent-border: 280 40% 85%;
+
+    /* Chart palette: rose, lavender, gold, green, blue */
+    --chart-1: 340 65% 48%;
+    --chart-2: 280 40% 55%;
+    --chart-3: 40 85% 36%;
+    --chart-4: 155 50% 33%;
+    --chart-5: 210 60% 46%;
   }
 
   .dark {
@@ -137,5 +144,12 @@
     --tag-accent-bg: 280 28% 22%;
     --tag-accent-text: 280 42% 82%;
     --tag-accent-border: 280 22% 32%;
+
+    /* Chart palette (dark mode) */
+    --chart-1: 340 70% 68%;
+    --chart-2: 280 50% 74%;
+    --chart-3: 45 85% 60%;
+    --chart-4: 155 45% 58%;
+    --chart-5: 210 65% 66%;
   }
 }
